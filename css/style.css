@@ -1,0 +1,37 @@
+body{
+font-family: Arial;
+background:#f2f2f2;
+text-align:center;
+}
+
+.container{
+background:white;
+width:500px;
+margin:auto;
+padding:25px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+input,select{
+width:80%;
+padding:10px;
+margin:5px;
+}
+
+button{
+padding:10px;
+margin:5px;
+cursor:pointer;
+}
+
+#digest{
+background:#eee;
+padding:10px;
+word-wrap:break-word;
+}
+
+#result{
+font-size:18px;
+font-weight:bold;
+}

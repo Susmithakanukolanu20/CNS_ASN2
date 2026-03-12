@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Message Digest Demo</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- CryptoJS CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Message Digest Algorithm Demo</h2>
+
+<h3>Sender</h3>
+
+<input type="text" id="message" placeholder="Enter message">
+
+<br><br>
+
+<select id="algorithm">
+<option value="MD5">MD5</option>
+<option value="SHA1">SHA-1</option>
+</select>
+
+<br><br>
+
+<button onclick="generateDigest()">Generate Digest</button>
+
+<p><b>Generated Digest:</b></p>
+<p id="digest"></p>
+
+<hr>
+
+<h3>Transmission Cases</h3>
+
+<button onclick="case1()">Case 1: Normal Transmission</button>
+<button onclick="case2()">Case 2: Message Modified</button>
+<button onclick="case3()">Case 3: Digest Modified</button>
+
+<hr>
+
+<h3>Receiver</h3>
+
+<p><b>Received Message:</b></p>
+<p id="receivedMsg"></p>
+
+<p><b>Received Digest:</b></p>
+<p id="receivedDigest"></p>
+
+<p><b>Verification Result:</b></p>
+<p id="result"></p>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
